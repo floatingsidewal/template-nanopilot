@@ -1,0 +1,11 @@
+{
+  "name": "my-agent",
+  "workspaceVersion": 1,
+  "platformVersion": ">=0.1.0",
+  "displayName": "My Agent",
+  "description": {
+    "short": "My AI agent powered by NanoPilot",
+    "full": "My AI agent powered by NanoPilot"
+  },
+  "accentColor": "#4F46E5"
+}

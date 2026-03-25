@@ -1,0 +1,14 @@
+services:
+  agent:
+    image: ghcr.io/floatingsidewal/nanopilot:${NANOPILOT_VERSION:-latest}
+    volumes:
+      - ./workspace:/workspace:ro
+      - agent-data:/data
+    env_file:
+      - .env
+    ports:
+      - "${NANOPILOT_PORT:-3978}:3978"
+    restart: unless-stopped
+
+volumes:
+  agent-data:
